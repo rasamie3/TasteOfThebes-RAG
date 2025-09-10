@@ -1,0 +1,4 @@
+requests
+chromadb
+faiss-cpu
+sentence-transformers
